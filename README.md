@@ -2,8 +2,6 @@
 
 A structured API automation framework built with Python, pytest, and requests, demonstrating a three-layer assertion strategy against a public REST API.
 
-![API Test Suite](https://github.com/harshchaudhary-dev/api-testing-framework/actions/workflows/api-tests.yml/badge.svg)
-
 ---
 
 ## Overview
